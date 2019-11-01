@@ -16,6 +16,25 @@ Na tabela abaixo têm-se um resumo de todas as normas necessárias para um traba
 | ABNT NBR 6027 | Informação e documentação - Sumário - Apresentação | Estabelece os requisitos para apresentação de sumário de documentos que exijam visão de conjunto e facilidade de localização das seções e outras partes. |
 | ABNT NBR 6028 | Informação e documentação - Resumo - Apresentação | Estabelece os requisitos para redação e apresentação de resumos. |
 | ABNT NBR 6034 | Informação e documentação - Índice - Apresentação | Estabelece os requisitos de apresentação e os critérios básicos para a elaboração de índices. |
+| IBGE, 1993 | Normas de Apresentação Tabular  | Fornece elementos que asseguram a padronização e racionalização da apresentação de dados numéricos em tabelas. |
+| CCAA2 | Código de Catalogação Anglo-Americano | Fornece os elementos para criação de descrições bibliográficas. |
+
+<br>
+
+## Regras gerais de apresentação
+
+| objeto | especificação |
+|---|---|
+| Formato | Papel branco, formato A4 (21 cm x 29,7 cm), digitados ou datilografados na cor preta, com exceção das ilustrações, e impressão somente em um dos lados, com exceção a folha de rosto. |
+| Margem | Esquerda e superior de 3 cm; direita e inferior de 2 cm. |
+| Espacejamento | <ul><li>Espaço simples (): citações de mais de três linhas, notas, referências, legendas das ilustrações e tabelas, ficha catalográfica, natureza do trabalho, objetivo, nome da instituição a que é submetida e área de concentração.</li><li>Espaço duplo (): corpo do texto, referências.</li><li>Dois espaços duplos (): títulos das subseções (antes e depois).</li><li>Alinhamento centralizado: na folha de rosto e na folha de aprovação, a natureza do trabalho, o objetivo, o nome da instituição a que é submetida e a área de concentração.</li><li>Notas de rodapé: devem estar dentro das margens, separadas do texto por um espaço simples de entrelinhas e por filete de 3 cm, a partir da margem esquerda.</li><li>Indicativos de seção: precede seu título, alinhado à esquerda, separado por um espaço de caractere. </li><li>Títulos sem indicativo numérico (errata, agradecimentos, lista de ilustrações, lista de abreviaturas e siglas, lista de símbolos, resumos, sumário, referências, glossário, apêndice(s), anexo(s) e índice(s)): devem ser centralizados.</li><li>Elementos sem título e sem indicativo numérico: folha de aprovação, dedicatória e epígrafe.</li></ul> |
+| Paginação | <ul><li>Todas as folhas do trabalho, a partir da folha de rosto, devem ser contadas sequencialmente, mas não numeradas.</li><li>A numeração é colocada, a partir da primeira folha da parte textual, em algarismos arábicos, no canto superior direito da folha, a 2 cm da borda superior, ficando o último algarismo a 2 cm da borda direita da folha.</li><li>No caso de o trabalho ser constituído de mais de um volume, deve ser mantida uma única seqüência de numeração das folhas, do primeiro ao último volume.</li><li>Havendo apêndice e anexo, as suas folhas devem ser numeradas de maneira contínua e sua paginação deve dar seguimento à do texto principal.</li></ul> |
+| Numeração progressiva | NBR 6024 |
+| Citações | NBR 10520 |
+| Siglas | Quando aparece pela primeira vez no texto, a forma completa do nome precede a sigla, colocada entre parênteses. |
+| Equações e fórmulas | <ul><li>Aparecem destacadas no texto, de modo a facilitar sua leitura.</li><li>Na seqüência normal do texto, é permitido o uso de uma entrelinha maior que comporte seus elementos (expoentes, índices e outros).</li><li>Quando destacadas do parágrafo são centralizadas e, se necessário, deve-se numerá-las.</li><li>Quando fragmentadas em mais de uma linha, por falta de espaço, devem ser interrompidas antes do sinal de igualdade ou depois dos sinais de adição, subtração, multiplicação e divisão.</li></ul> |
+| Ilustrações | <ul><li>Qualquer que seja seu tipo (desenhos, esquemas, fluxogramas, fotografias, gráficos, mapas, organogramas, plantas, quadros, retratos e outros) sua identificação aparece na parte inferior, precedida da palavra designativa, seguida de seu número de ordem de ocorrência no texto, em algarismos arábicos, do respectivo título e/ou legenda explicativa de forma breve e clara, dispensando consulta ao texto, e da fonte.</li><li>A ilustração deve ser inserida o mais próximo possível do trecho a que se refere, conforme o projeto gráfico.</li></ul> |
+| Tabelas | IBGE |
 
 <br>
 
@@ -23,6 +42,38 @@ Na tabela abaixo têm-se um resumo de todas as normas necessárias para um traba
 
 ### Pré-textual
 
+| objeto | requisito | especificação |
+|---|---|---|
+| Capa | obrigatório |  |
+| Lombada | opcional |  |
+| Folha de rosto | obrigatório |  |
+| Errata | opcional |  |
+| Folha de aprovação | obrigatório |  |
+| Dedicatória(s) | opcional |  |
+| Agradecimento(s) | opcional |  |
+| Epígrafe | opcional |  |
+| Resumo na língua vernácula | obrigatório |  |
+| Resumo em língua estrangeira | obrigatório |  |
+| Lista de ilustrações | opcional |  |
+| Lista de tabelas | opcional |  |
+| Lista de abreviaturas e siglas | opcional |  |
+| Lista de símbolos | opcional |  |
+| Sumário | obrigatório |  |
+
 ### Textual
 
+| objeto | especificação |
+|---|---|
+| Introdução |  |
+| Desenvolvimento |  |
+| Conclusão |  |
+
 ### Pós-textual
+
+| objeto | requisito | especificação |
+|---|---|---|
+| Referências | obrigatório |  |
+| Glossário | opcional |  |
+| Apêndice(s) | opcional |  |
+| Anexo(s) | opcional |  |
+| Índice(s) | opcional |  |
