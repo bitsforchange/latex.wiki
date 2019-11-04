@@ -12,7 +12,7 @@ Na tabela abaixo têm-se um resumo de todas as normas necessárias para um traba
 | ABNT NBR 10520 | Informação e documentação - Citações em documentos - Apresentação | Especifica as características exigíveis para apresentação de citações em documentos. |
 | ABNT NBR 12225 | Informação e documentação - Lombada - Apresentação | Estabelece os requisitos para a apresentação de lombadas e aplica-se exclusivamente a documentos em caracteres latinos, gregos ou cirílicos. |
 | ABNT NBR 6023 | Informação e documentação - Referências - Elaboração | Estabelece os elementos a serem incluídos em referências. |
-| ABNT NBR 6024 | Informação e documentação - Numeração progressiva das seções de um documento escrito - Apresentação | Estabelece um sistema de numeração progressiva das seções de documentos escritos, de modo a expor numa seqüência lógica o inter-relacionamento da matéria e a permitir sua localização. |
+| ABNT NBR 6024 | Informação e documentação - Numeração progressiva das seções de um documento escrito - Apresentação | Estabelece um sistema de numeração progressiva das seções de documentos escritos, de modo a expor numa sequência lógica o inter-relacionamento da matéria e a permitir sua localização. |
 | ABNT NBR 6027 | Informação e documentação - Sumário - Apresentação | Estabelece os requisitos para apresentação de sumário de documentos que exijam visão de conjunto e facilidade de localização das seções e outras partes. |
 | ABNT NBR 6028 | Informação e documentação - Resumo - Apresentação | Estabelece os requisitos para redação e apresentação de resumos. |
 | ABNT NBR 6034 | Informação e documentação - Índice - Apresentação | Estabelece os requisitos de apresentação e os critérios básicos para a elaboração de índices. |
@@ -22,6 +22,8 @@ Na tabela abaixo têm-se um resumo de todas as normas necessárias para um traba
 <br>
 
 ## Regras gerais de apresentação
+
+![abnt](https://img.shields.io/badge/NBR-14724:2011-yellow.svg)
 
 | objeto | especificação |
 |---|---|
@@ -40,40 +42,44 @@ Na tabela abaixo têm-se um resumo de todas as normas necessárias para um traba
 
 ## Estrutura de um documento
 
+![abnt](https://img.shields.io/badge/NBR-14724:2011-yellow.svg)
+![requisito](https://img.shields.io/badge/Requisito-obrigatório-green.svg)
+![requisito](https://img.shields.io/badge/Requisito-opcional-red.svg)
+
 ### Pré-textual
 
-| objeto | requisito | especificação |
-|---|---|---|
-| Capa | obrigatório |  |
-| Lombada | opcional |  |
-| Folha de rosto | obrigatório |  |
-| Errata | opcional |  |
-| Folha de aprovação | obrigatório |  |
-| Dedicatória(s) | opcional |  |
-| Agradecimento(s) | opcional |  |
-| Epígrafe | opcional |  |
-| Resumo na língua vernácula | obrigatório |  |
-| Resumo em língua estrangeira | obrigatório |  |
-| Lista de ilustrações | opcional |  |
-| Lista de tabelas | opcional |  |
-| Lista de abreviaturas e siglas | opcional |  |
-| Lista de símbolos | opcional |  |
-| Sumário | obrigatório |  |
+| objeto | especificação |
+|---|---|
+|![requisito](https://img.shields.io/badge/%20-green.svg) Capa| Informações são transcritas na seguinte ordem: <ol><li>nome da instituição (opcional);</li><li>nome do autor;</li><li>título;</li><li>subtítulo, se houver;</li><li>número de volumes (se houver mais de um, deve constar em cada capa a especificação do respectivo volume);</li><li>local (cidade) da instituição onde deve ser apresentado;</li><li>ano de depósito (da entrega).</li></ol>|
+|![requisito](https://img.shields.io/badge/%20-red.svg) Lombada| Informações devem ser impressas, conforme a [NBR 12225](): <ol><li>nome do autor, impresso longitudinalmente e legível do alto para o pé da lombada. Esta forma possibilita a leitura</li><li>quando o trabalho está no sentido horizontal, com a face voltada para cima;</li><li>título do trabalho, impresso da mesma forma que o nome do autor;</li><li>elementos alfanuméricos de identificação, por exemplo: v. 2.</li></ol>|
+|![requisito](https://img.shields.io/badge/%20-green.svg) Folha de rosto|**Anverso da folha de rosto**<br>Os elementos devem figurar na seguinte ordem: <ol><li>nome do autor: responsável intelectual do trabalho;</li><li>título principal do trabalho: deve ser claro e preciso, identificando o seu conteúdo e possibilitando a indexação e</li><li>recuperação da informação;</li><li>subtítulo: se houver, deve ser evidenciada a sua subordinação ao título principal, precedido de dois-pontos;</li><li>número de volumes (se houver mais de um, deve constar em cada folha de rosto a especificação do respectivo</li><li>volume);</li><li>natureza (tese, dissertação, trabalho de conclusão de curso e outros) e objetivo (aprovação em disciplina, grau</li><li>pretendido e outros); nome da instituição a que é submetido; área de concentração;</li><li>nome do orientador e, se houver, do co-orientador;</li><li>local (cidade) da instituição onde deve ser apresentado;</li><li>ano de depósito (da entrega).</li></ol><br>**Verso da folha de rosto**<br>Deve conter a ficha catalográfica, conforme o [Código de Catalogação Anglo-Americano]() vigente.|
+|![requisito](https://img.shields.io/badge/%20-red.svg) Errata| Deve ser inserido logo após a folha de rosto, constituído pela referência do trabalho e pelo texto da errata e disposto da maneira indicada no item correspondente da referida norma vigente. |
+|![requisito](https://img.shields.io/badge/%20-green.svg) Folha de aprovação| Colocado logo após a folha de rosto, constituído pelo nome do autor do trabalho, título do trabalho e subtítulo (se houver), natureza, objetivo, nome da instituição a que é submetido, área de concentração, data de aprovação, nome, titulação e assinatura dos componentes da banca examinadora e instituições a que pertencem.<br>A data de aprovação e assinaturas dos membros componentes da banca examinadora são colocadas após a aprovação do trabalho. |
+|![requisito](https://img.shields.io/badge/%20-red.svg) Dedicatória(s)| Colocado após a folha de aprovação. |
+|![requisito](https://img.shields.io/badge/%20-red.svg) Agradecimento(s)| Colocado após a dedicatória. |
+|![requisito](https://img.shields.io/badge/%20-red.svg) Epígrafe| Colocado após os agradecimentos. Podem também constar epígrafes nas folhas de abertura das seções primárias (`norma carece de referência`). |
+|![requisito](https://img.shields.io/badge/%20-green.svg) Resumo na língua vernácula| Constituído de uma seqüência de frases concisas e objetivas e não de uma simples enumeração de tópicos, não ultrapassando 500 palavras, seguido, logo abaixo, das palavras representativas do conteúdo do trabalho, isto é, palavras-chave e/ou descritores, conforme a [NBR 6028]().|
+|![requisito](https://img.shields.io/badge/%20-green.svg) Resumo em língua estrangeira| Com as mesmas características do resumo em língua vernácula, digitado ou datilografado em folha separada (em inglês Abstract, em espanhol Resumen, em francês Résumé, por exemplo). Deve ser seguido das palavras representativas do conteúdo do trabalho, isto é, palavras-chave e/ou descritores, na língua.|
+|![requisito](https://img.shields.io/badge/%20-red.svg) Lista de ilustrações| Deve ser elaborado de acordo com a ordem apresentada no texto, com cada item designado por seu nome específico, acompanhado do respectivo número da página. Quando necessário, recomenda-se a elaboração de lista própria para cada tipo de ilustração (desenhos, esquemas, fluxogramas, fotografias, gráficos, mapas, organogramas, plantas, quadros, retratos e outros).|
+|![requisito](https://img.shields.io/badge/%20-red.svg) Lista de tabelas| Elaborado de acordo com a ordem apresentada no texto, com cada item designado por seu nome específico, acompanhado do respectivo número da página.|
+|![requisito](https://img.shields.io/badge/%20-red.svg) Lista de abreviaturas e siglas| Consiste na relação alfabética das abreviaturas e siglas utilizadas no texto, seguidas das palavras ou expressões correspondentes grafadas por extenso. Recomenda-se a elaboração de lista própria para cada tipo.|
+|![requisito](https://img.shields.io/badge/%20-red.svg) Lista de símbolos| Deve ser elaborado de acordo com a ordem apresentada no texto, com o devido significado.|
+|![requisito](https://img.shields.io/badge/%20-green.svg) Sumário| Cujas partes são acompanhadas do(s) respectivo(s) número(s) da(s) página(s). Havendo mais de um volume, em cada um deve constar o sumário completo do trabalho, conforme a [NBR 6027]().|
 
 ### Textual
 
 | objeto | especificação |
 |---|---|
-| Introdução |  |
-| Desenvolvimento |  |
-| Conclusão |  |
+|![requisito](https://img.shields.io/badge/%20-green.svg) Introdução |  |
+|![requisito](https://img.shields.io/badge/%20-green.svg) Desenvolvimento |  |
+|![requisito](https://img.shields.io/badge/%20-green.svg) Conclusão |  |
 
 ### Pós-textual
 
 | objeto | requisito | especificação |
 |---|---|---|
-| Referências | obrigatório |  |
-| Glossário | opcional |  |
-| Apêndice(s) | opcional |  |
-| Anexo(s) | opcional |  |
-| Índice(s) | opcional |  |
+|![requisito](https://img.shields.io/badge/%20-green.svg) Referências|  |
+|![requisito](https://img.shields.io/badge/%20-red.svg) Glossário |  |
+|![requisito](https://img.shields.io/badge/%20-red.svg) Apêndice(s) |  |
+|![requisito](https://img.shields.io/badge/%20-red.svg) Anexo(s) |  |
+|![requisito](https://img.shields.io/badge/%20-red.svg) Índice(s) |  |
