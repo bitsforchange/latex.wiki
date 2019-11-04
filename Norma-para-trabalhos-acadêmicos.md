@@ -18,6 +18,7 @@ Na tabela abaixo têm-se um resumo de todas as normas necessárias para um traba
 | ABNT NBR 6034 | Informação e documentação - Índice - Apresentação | Estabelece os requisitos de apresentação e os critérios básicos para a elaboração de índices. |
 | IBGE, 1993 | Normas de Apresentação Tabular  | Fornece elementos que asseguram a padronização e racionalização da apresentação de dados numéricos em tabelas. |
 | CCAA2 | Código de Catalogação Anglo-Americano | Fornece os elementos para criação de descrições bibliográficas. |
+| ABNT NBR 10522 | Abreviação na descrição bibliográfica - Procedimento | fixa as condições exigíveis para uniformizar as abreviaturas mais comumente usadas, em português, na descrição bibliográfica de documentos em geral, especialmente monografias. |
 
 <br>
 
@@ -116,6 +117,29 @@ sistematização (obras literárias em geral).
 ### Citações
 ![abnt](https://img.shields.io/badge/NBR-10520:2002-yellow.svg)
 
+Especifica as características exigíveis para apresentação de citações em documentos.
+Faz uso complementar das normas [NBR 6023](#referências) e [NBR 10522](#abreviação).
+
+#### Regras gerais de apresentação
+
+As citações podem aparecer tanto no texto, quanto em notas de rodapé.
+No entanto, o uso do ponto final após as citações deve atender às regras gramaticais.
+
+- Nas citações, as chamadas pelo sobrenome do autor, pela instituição responsável ou título incluído na sentença devem ser em letras maiúsculas e minúsculas e, quando estiverem entre parênteses, devem ser em letras maiúsculas. Por exemplo: "... de acordo com o Nome Sobrenome (9999)." ou "a citação '[...] algo de importante a se considerar' (SOBRENOME, 9999, p. 9) faz referência a...".
+- Especificar no texto a(s) página(s), volume(s), tomo(s) ou seção(ões) da fonte consultada, nas citações diretas<sup>1</sup>. Este(s) deve(m) seguir a data, separado(s) por vírgula e precedido(s) pelo termo, que o(s) caracteriza, de forma abreviada. Nas citações indiretas<sup>2</sup>, a indicação da(s) página(s) consultada(s) é opcional.
+- As citações diretas, no texto, de até três linhas, devem estar contidas entre aspas duplas. As aspas simples são utilizadas para indicar citação no interior da citação.
+- As citações diretas, no texto, com mais de três linhas, devem ser destacadas com recuo de 4 cm da margem esquerda, com letra menor que a do texto utilizado e sem as aspas. No caso de documentos datilografados, deve-se observar apenas o recuo.
+- As supressões devem ser indicadas por [...]; interpolações, acréscimos ou comentários por [ ]; e ênfase ou destaques por grifo ou negrito ou itálico.
+- Quando se tratar de dados obtidos por informação verbal (palestras, debates, comunicações etc.), indicar, entre parênteses, a expressão informação verbal, mencionando-se os dados disponíveis, em nota de rodapé.
+- Na citação de trabalhos em fase de elaboração, deve ser mencionado o fato, indicando-se os dados disponíveis, em nota de rodapé.
+- Para enfatizar trechos da citação, deve-se destacá-los indicando esta alteração com a expressão *grifo nosso* entre parênteses, após a chamada da citação, ou *grifo do autor*, caso o destaque já faça parte da obra consultada.
+- Quando a citação incluir texto traduzido pelo autor, deve-se incluir, após a chamada da citação, a expressão *tradução nossa*, entre parênteses.
+
+
+> <sup>1</sup> **Citação direta:** Transcrição textual de parte da obra do autor consultado.
+> 
+> <sup>2</sup> **Citação indireta:** Texto baseado na obra do autor consultado.
+
 ### Tabelas
 ![abnt](https://img.shields.io/badge/IBGE-3.ed.:1993-yellow.svg)
 
@@ -137,3 +161,7 @@ sistematização (obras literárias em geral).
 ### Índice(s)
 ![abnt](https://img.shields.io/badge/NBR-6034:2004-yellow.svg)
 
+### Abreviação
+![abnt](https://img.shields.io/badge/NBR-10522:1988-yellow.svg)
+
+https://www.abntcatalogo.com.br/norma.aspx?ID=55120
