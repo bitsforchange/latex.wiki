@@ -84,10 +84,34 @@ Na tabela abaixo têm-se um resumo de todas as normas necessárias para um traba
 |![requisito](https://img.shields.io/badge/%20-red.svg) Anexo(s) | Seguem formatação similar aos apêndices, salvo por sua identificação. Exemplo: "ANEXO A – Título do anexo".|
 |![requisito](https://img.shields.io/badge/%20-red.svg) Índice(s) | [NBR 6034](#Índices) |
 
+<br>
+
 ## Normas complementares
 
 ### Numeração progressiva
 ![abnt](https://img.shields.io/badge/NBR-6024:2003-yellow.svg)
+
+- Estabelece um sistema de numeração progressiva das seções de documentos escritos, de modo a expor numa
+sequência lógica o inter-relacionamento da matéria e a permitir sua localização.
+- Aplica-se à redação de todos os tipos de documentos escritos, independentemente do seu suporte, com
+exceção daqueles que possuem sistematização própria (dicionários, vocabulários etc.) ou que não necessitam de
+sistematização (obras literárias em geral).
+
+#### Regras gerais de apresentação
+
+1. São empregados algarismos arábicos na numeração.
+2. O indicativo de seção é alinhado na margem esquerda, precedendo o título, dele separado por um espaço.
+3. Deve-se limitar a numeração progressiva até a seção quinária.
+4. O indicativo das seções primárias deve ser grafado em números inteiros a partir de 1.
+5. O indicativo de uma seção secundária é constituído pelo indicativo da seção primária a que pertence, seguido do número que lhe for atribuído na seqüência do assunto e separado por ponto. Repete-se o mesmo processo em relação às demais seções.
+6. Não se utilizam ponto, hífen, travessão ou qualquer sinal após o indicativo de seção ou de seu título.
+7. Destacam-se gradativamente os títulos das seções, utilizando os recursos de negrito, itálico ou grifo e redondo, caixa alta ou versal e outro. O título das seções (primárias, secundárias etc.) deve ser colocado após sua numeração, dele separado por um espaço. O texto deve iniciar-se em outra linha. *Todas as seções devem conter um texto relacionado com elas.*
+8. Quando for necessário enumerar os diversos assuntos de uma seção que não possua título, esta deve ser subdividida em alíneas.
+> - Quando as alíneas forem cumulativas ou alternativas, pode ser acrescentado, após a penúltima, e/ou conforme o caso. As alíneas, exceto a última, terminam em ponto-e-vírgula.
+> - A disposição gráfica das alíneas obedece às seguintes regras:
+>> <ol type="a"><li>o trecho final do texto correspondente, anterior às alíneas, termina em dois pontos;</li><li>as alíneas são ordenadas alfabeticamente;</li><li>as letras indicativas das alíneas são reentradas em relação à margem esquerda;</li><li>o texto da alínea começa por letra minúscula e termina em ponto-e-vírgula, exceto a última que termina em ponto; e, nos casos em que se seguem subalíneas, estas terminam em vírgula;</li><li>a segunda e as seguintes linhas do texto da alínea começam sob a primeira letra do texto da própria alínea.</li></ol> 
+9. Quando a exposição da idéia assim o exigir, a alínea pode ser subdividida em subalíneas. As subalíneas devem começar por um hífen, colocado sob a primeira letra do texto da alínea correspondente, dele separadas por um espaço. As linhas seguintes do texto da subalínea começam sob a primeira letra do próprio texto.
+10. Os indicativos devem ser citados no texto de acordo com os seguintes exemplos: *... na seção 4*, *... ver 2.2*, *... em 1.1.2.2*, *§ 3°* ou *... 3° parágrafo de 1.1.2.2*.
 
 ### Citações
 ![abnt](https://img.shields.io/badge/NBR-10520:2002-yellow.svg)
