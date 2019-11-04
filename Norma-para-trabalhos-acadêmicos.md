@@ -31,12 +31,12 @@ Na tabela abaixo têm-se um resumo de todas as normas necessárias para um traba
 | Margem | Esquerda e superior de 3 cm; direita e inferior de 2 cm. |
 | Espacejamento | <ul><li>Espaço simples (): citações de mais de três linhas, notas, referências, legendas das ilustrações e tabelas, ficha catalográfica, natureza do trabalho, objetivo, nome da instituição a que é submetida e área de concentração.</li><li>Espaço duplo (): corpo do texto, referências.</li><li>Dois espaços duplos (): títulos das subseções (antes e depois).</li><li>Alinhamento centralizado: na folha de rosto e na folha de aprovação, a natureza do trabalho, o objetivo, o nome da instituição a que é submetida e a área de concentração.</li><li>Notas de rodapé: devem estar dentro das margens, separadas do texto por um espaço simples de entrelinhas e por filete de 3 cm, a partir da margem esquerda.</li><li>Indicativos de seção: precede seu título, alinhado à esquerda, separado por um espaço de caractere. </li><li>Títulos sem indicativo numérico (errata, agradecimentos, lista de ilustrações, lista de abreviaturas e siglas, lista de símbolos, resumos, sumário, referências, glossário, apêndice(s), anexo(s) e índice(s)): devem ser centralizados.</li><li>Elementos sem título e sem indicativo numérico: folha de aprovação, dedicatória e epígrafe.</li></ul> |
 | Paginação | <ul><li>Todas as folhas do trabalho, a partir da folha de rosto, devem ser contadas sequencialmente, mas não numeradas.</li><li>A numeração é colocada, a partir da primeira folha da parte textual, em algarismos arábicos, no canto superior direito da folha, a 2 cm da borda superior, ficando o último algarismo a 2 cm da borda direita da folha.</li><li>No caso de o trabalho ser constituído de mais de um volume, deve ser mantida uma única seqüência de numeração das folhas, do primeiro ao último volume.</li><li>Havendo apêndice e anexo, as suas folhas devem ser numeradas de maneira contínua e sua paginação deve dar seguimento à do texto principal.</li></ul> |
-| Numeração progressiva | NBR 6024 |
-| Citações | NBR 10520 |
+| Numeração progressiva | [NBR 6024]() |
+| Citações | [NBR 10520]() |
 | Siglas | Quando aparece pela primeira vez no texto, a forma completa do nome precede a sigla, colocada entre parênteses. |
 | Equações e fórmulas | <ul><li>Aparecem destacadas no texto, de modo a facilitar sua leitura.</li><li>Na seqüência normal do texto, é permitido o uso de uma entrelinha maior que comporte seus elementos (expoentes, índices e outros).</li><li>Quando destacadas do parágrafo são centralizadas e, se necessário, deve-se numerá-las.</li><li>Quando fragmentadas em mais de uma linha, por falta de espaço, devem ser interrompidas antes do sinal de igualdade ou depois dos sinais de adição, subtração, multiplicação e divisão.</li></ul> |
 | Ilustrações | <ul><li>Qualquer que seja seu tipo (desenhos, esquemas, fluxogramas, fotografias, gráficos, mapas, organogramas, plantas, quadros, retratos e outros) sua identificação aparece na parte inferior, precedida da palavra designativa, seguida de seu número de ordem de ocorrência no texto, em algarismos arábicos, do respectivo título e/ou legenda explicativa de forma breve e clara, dispensando consulta ao texto, e da fonte.</li><li>A ilustração deve ser inserida o mais próximo possível do trecho a que se refere, conforme o projeto gráfico.</li></ul> |
-| Tabelas | IBGE |
+| Tabelas | [IBGE]() |
 
 <br>
 
@@ -70,16 +70,46 @@ Na tabela abaixo têm-se um resumo de todas as normas necessárias para um traba
 
 | objeto | especificação |
 |---|---|
-|![requisito](https://img.shields.io/badge/%20-green.svg) Introdução |  |
-|![requisito](https://img.shields.io/badge/%20-green.svg) Desenvolvimento |  |
-|![requisito](https://img.shields.io/badge/%20-green.svg) Conclusão |  |
+|![requisito](https://img.shields.io/badge/%20-green.svg) Introdução | Devem constar a delimitação do assunto tratado, objetivos da pesquisa e outros elementos necessários para situar o tema do trabalho.|
+|![requisito](https://img.shields.io/badge/%20-green.svg) Desenvolvimento | Contém a exposição ordenada e pormenorizada do assunto. Divide-se em seções e subseções, que variam em função da abordagem do tema e do método.|
+|![requisito](https://img.shields.io/badge/%20-green.svg) Conclusão | Apresentam-se conclusões correspondentes aos objetivos ou hipóteses.<br>*É opcional apresentar os desdobramentos relativos à importância, síntese, projeção, repercussão, encaminhamento e outros.*|
 
 ### Pós-textual
 
 | objeto | requisito | especificação |
 |---|---|---|
-|![requisito](https://img.shields.io/badge/%20-green.svg) Referências|  |
-|![requisito](https://img.shields.io/badge/%20-red.svg) Glossário |  |
-|![requisito](https://img.shields.io/badge/%20-red.svg) Apêndice(s) |  |
-|![requisito](https://img.shields.io/badge/%20-red.svg) Anexo(s) |  |
-|![requisito](https://img.shields.io/badge/%20-red.svg) Índice(s) |  |
+|![requisito](https://img.shields.io/badge/%20-green.svg) Referências| [NBR 6023]() |
+|![requisito](https://img.shields.io/badge/%20-red.svg) Glossário | Elaborado em ordem alfabética.|
+|![requisito](https://img.shields.io/badge/%20-red.svg) Apêndice(s) | O(s) apêndice(s) são identificados por letras maiúsculas consecutivas, travessão e pelos respectivos títulos. Excepcionalmente utilizam-se letras maiúsculas dobradas, na identificação dos apêndices, quando esgotadas as 23 letras do alfabeto. Exemplo "APÊNDICE A – Título do apêndice".|
+|![requisito](https://img.shields.io/badge/%20-red.svg) Anexo(s) | Seguem formatação similar aos apêndices, salvo por sua identificação. Exemplo: "ANEXO A – Título do anexo".|
+|![requisito](https://img.shields.io/badge/%20-red.svg) Índice(s) | [NBR 6034]() |
+
+## Normas complementares
+
+### Numeração progressiva
+![abnt](https://img.shields.io/badge/NBR-6024:2003-yellow.svg)
+
+### Citações
+![abnt](https://img.shields.io/badge/NBR-10520:2002-yellow.svg)
+
+### Tabelas
+![abnt](https://img.shields.io/badge/IBGE-3.ed.:1993-yellow.svg)
+
+### Lombada
+![abnt](https://img.shields.io/badge/NBR-12225:2004-yellow.svg)
+
+### Folha de rosto
+![abnt](https://img.shields.io/badge/CCAA-2.ed.:1978-yellow.svg)
+
+### Resumo na língua vernácula
+![abnt](https://img.shields.io/badge/NBR-6028:2003-yellow.svg)
+
+### Sumário
+![abnt](https://img.shields.io/badge/NBR-6027:2003-yellow.svg)
+
+### Referências
+![abnt](https://img.shields.io/badge/NBR-6023:2002-yellow.svg)
+
+### Índice(s)
+![abnt](https://img.shields.io/badge/NBR-6034:2004-yellow.svg)
+
