@@ -77,8 +77,8 @@ Na tabela abaixo têm-se um resumo de todas as normas necessárias para um traba
 
 ### Pós-textual
 
-| objeto | requisito | especificação |
-|---|---|---|
+| objeto | requisito |
+|---|---|
 |![requisito](https://img.shields.io/badge/%20-green.svg) Referências| [NBR 6023](#referências) |
 |![requisito](https://img.shields.io/badge/%20-red.svg) Glossário | Elaborado em ordem alfabética.|
 |![requisito](https://img.shields.io/badge/%20-red.svg) Apêndice(s) | O(s) apêndice(s) são identificados por letras maiúsculas consecutivas, travessão e pelos respectivos títulos. Excepcionalmente utilizam-se letras maiúsculas dobradas, na identificação dos apêndices, quando esgotadas as 23 letras do alfabeto. Exemplo "APÊNDICE A – Título do apêndice".|
@@ -135,6 +135,66 @@ No entanto, o uso do ponto final após as citações deve atender às regras gra
 - Para enfatizar trechos da citação, deve-se destacá-los indicando esta alteração com a expressão *grifo nosso* entre parênteses, após a chamada da citação, ou *grifo do autor*, caso o destaque já faça parte da obra consultada.
 - Quando a citação incluir texto traduzido pelo autor, deve-se incluir, após a chamada da citação, a expressão *tradução nossa*, entre parênteses.
 
+#### Sistema de chamada
+
+As citações devem ser indicadas no texto por um sistema de chamada: numérico ou autor-data.
+Qualquer que seja o método adotado, deve ser seguido consistentemente ao longo de todo o trabalho, permitindo sua correlação na lista de referências ou em notas de rodapé.
+
+##### Sistema autor-data
+
+Neste sistema, a indicação da fonte é feita:
+
+- pelo sobrenome de cada autor ou pelo nome de cada entidade responsável até o primeiro sinal de pontuação, seguido(s) da data de publicação do documento e da(s) página(s) da citação, no caso de citação direta, separados por vírgula e entre parênteses;
+- pela primeira palavra do título seguida de reticências, no caso das obras sem indicação de autoria ou responsabilidade, seguida da data de publicação do documento e da(s) página(s) da citação, no caso de citação direta, separados por vírgula e entre parênteses;
+- se o título iniciar por artigo (definido ou indefinido), ou monossílabo, este deve ser incluído na indicação da fonte.
+
+Outras considerações:
+
+- Quando o(s) nome(s) do(s) autor(es), instituição(ões) responsável(eis) estiver(em) incluído(s) na sentença,
+indica-se a data, entre parênteses, acrescida da(s) página(s), se a citação for direta<sup>1</sup>.
+- Quando houver coincidência de sobrenomes de autores, acrescentam-se as iniciais de seus prenomes; se mesmo
+assim existir coincidência, colocam-se os prenomes por extenso. Exemplo: (BARBOSA, C., 1958) e (BARBOSA, Cássio, 1965), ou (BARBOSA, O., 1959) e (BARBOSA, Celso, 1965).
+- As citações de diversos documentos de um mesmo autor, publicados num mesmo ano, são distinguidas pelo acréscimo de letras minúsculas, em ordem alfabética, após a data e sem espacejamento, conforme a lista de referências.
+- As citações indiretas de diversos documentos da mesma autoria, publicados em anos diferentes e mencionados
+simultaneamente, têm as suas datas separadas por vírgula. Exemplos: (DREYFUSS, 1989, 1991, 1995) e (CRUZ; CORREA; COSTA, 1998, 1999, 2000).
+- As citações indiretas de diversos documentos de vários autores, mencionados simultaneamente, devem ser
+separadas por ponto-e-vírgula, em ordem alfabética. Exemplo: (FONSECA, 1997; PAIVA, 1997; SILVA, 1997).
+
+##### Sistema numérico
+
+Neste sistema, a indicação da fonte é feita por uma numeração única e consecutiva, em algarismos arábicos, remetendo à lista de referências ao final do trabalho, do capítulo ou da parte, na mesma ordem em que aparecem no texto. Não se inicia a numeração das citações a cada página.
+
+- O sistema numérico não deve ser utilizado quando há notas de rodapé.
+- A indicação da numeração pode ser feita entre parênteses, alinhada ao texto, ou situada pouco acima da linha do texto em expoente à linha do mesmo, após a pontuação que fecha a citação. Exemplos: Diz Rui Barbosa: "Tudo é viver, previvendo." (15) ou Diz Rui Barbosa: "Tudo é viver, previvendo."<sup>15</sup>.
+
+#### Notas de rodapé
+
+Deve-se utilizar o sistema autor-data para as citações no texto e o numérico para notas explicativas.
+Devem ser alinhadas, a partir da segunda linha da mesma nota, abaixo da primeira letra da primeira palavra, de forma a destacar o expoente e sem espaço entre elas e com fonte menor.
+
+##### Notas de referência
+
+A numeração das notas de referência é feita por algarismos arábicos, devendo ter numeração única e consecutiva para cada capítulo ou parte. Não se inicia a numeração a cada página.
+
+- A primeira citação de uma obra, em nota de rodapé, deve ter sua referência completa. Exemplo: (no rodapé da página) <sup>8</sup>FARIA, José Eduardo (Org.). Direitos humanos, direitos sociais e justiça. São Paulo: Malheiros, 1994.
+- As subseqüentes citações da mesma obra podem ser referenciadas de forma abreviada, utilizando as seguintes
+expressões, abreviadas quando for o caso:
+> - Idem* – mesmo autor – Id.;
+> - Ibidem* – na mesma obra – Ibid.;
+> - Opus citatum*, opere citato* – obra citada – op. cit.;
+> - Passim – aqui e ali, em diversas passagens – passim;
+> - Loco citato – no lugar citado – loc. cit.;
+> - Confira*, confronte – Cf.;
+> - Sequentia – seguinte ou que se segue – et seq.;
+
+- A expressão apud – citado por, conforme, segundo – pode, também, ser usada no texto. Exemplo: (No texto) Segundo Silva (1983 apud ABREU, 1999, p. 3) diz ser [...].
+- As expressões com * só podem ser usadas na mesma página ou folha da citação a que se referem.
+
+##### Notas explicativas
+
+A numeração das notas explicativas é feita em algarismos arábicos, devendo ter numeração única e consecutiva para cada capítulo ou parte. Não se inicia a numeração a cada página.
+
+---
 
 > <sup>1</sup> **Citação direta:** Transcrição textual de parte da obra do autor consultado.
 > 
