@@ -241,6 +241,11 @@ Este é impresso longitudinalmente e legível do alto para o pé, ao lado da lom
 ### Resumo na língua vernácula
 ![abnt](https://img.shields.io/badge/NBR-6028:2003-yellow.svg)
 
+
+
+### Sumário
+![abnt](https://img.shields.io/badge/NBR-6027:2003-yellow.svg)
+
 Estabelece os requisitos para apresentação de sumário de documentos que exijam visão de conjunto e facilidade de localização das seções e outras partes.
 Aplica-se também, no que couber, a documentos eletrônicos.
 Faz uso complementar da norma [NBR 6024](#numeração-progressiva).
@@ -278,9 +283,6 @@ Em publicações periódicas, o sumário:
 (c) números das páginas em que se distribui o texto (exemplo: 27, 35, 64 ou 27-30, 35-38, 64-70).
 - Se houver um único sumário, podem ser colocadas traduções dos títulos após os títulos originais, separados por barra oblíqua ("/") ou travessão ("&mdash;").
 - Se o documento for apresentado em mais de um idioma, para o mesmo texto, recomenda-se um sumário separado para cada idioma, inclusive a palavra sumário, em páginas distintas.
-
-### Sumário
-![abnt](https://img.shields.io/badge/NBR-6027:2003-yellow.svg)
 
 ### Referências
 ![abnt](https://img.shields.io/badge/NBR-6023:2002-yellow.svg)
