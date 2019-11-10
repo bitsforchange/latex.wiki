@@ -241,7 +241,30 @@ Este é impresso longitudinalmente e legível do alto para o pé, ao lado da lom
 ### Resumo na língua vernácula
 ![abnt](https://img.shields.io/badge/NBR-6028:2003-yellow.svg)
 
+Estabelece os requisitos para redação e apresentação de resumos.
 
+#### Definições
+
+- **palavra-chave:** Palavra representativa do conteúdo do documento, escolhida, preferentemente, em vocabulário
+controlado.
+- **resumo:** Apresentação concisa dos pontos relevantes de um documento.
+- **resumo crítico:** Resumo redigido por especialistas com análise crítica de um documento. Também chamado de resenha. Quando analisa apenas uma determinada edição entre várias, denomina-se recensão.
+- **resumo indicativo:** Indica apenas os pontos principais do documento, não apresentando dados qualitativos, quantitativos etc. De modo geral, não dispensa a consulta ao original.
+- **resumo informativo:** Informa ao leitor finalidades, metodologia, resultados e conclusões do documento, de tal forma que este possa, inclusive, dispensar a consulta ao original.
+
+#### Regras gerais de apresentação
+
+- Deve ressaltar o objetivo, o método, os resultados e as conclusões do documento. A ordem e a extensão
+destes itens dependem do tipo de resumo (informativo ou indicativo) e do tratamento que cada item recebe no documento original.
+- Deve ser precedido da referência do documento, com exceção do resumo inserido no próprio documento.
+- Deve ser composto de uma sequência de frases concisas, afirmativas e não de enumeração de tópicos. Recomenda-se o uso de parágrafo único.
+- A primeira frase deve ser significativa, explicando o tema principal do documento. A seguir, deve-se indicar a
+informação sobre a categoria do tratamento (memória, estudo de caso, análise da situação etc.).
+- Deve-se usar o verbo na voz ativa e na terceira pessoa do singular.
+- As palavras-chave devem figurar logo abaixo do resumo, antecedidas da expressão "Palavras-chave:", separadas entre si por ponto e finalizadas também por ponto.
+- Devem-se evitar: (a) símbolos e contrações que não sejam de uso corrente; (b) fórmulas, equações, diagramas etc., que não sejam absolutamente necessários; quando seu emprego for imprescindível, defini-los na primeira vez que aparecerem.
+- Quanto a sua extensão os resumos devem ter: (a) de 150 a 500 palavras os de trabalhos acadêmicos (teses, dissertações e outros) e relatórios técnico-científicos; (b) de 100 a 250 palavras os de artigos de periódicos; (c) de 50 a 100 palavras os destinados a indicações breves.
+- Os resumos críticos, por suas características especiais, não estão sujeitos a limite de palavras.
 
 ### Sumário
 ![abnt](https://img.shields.io/badge/NBR-6027:2003-yellow.svg)
