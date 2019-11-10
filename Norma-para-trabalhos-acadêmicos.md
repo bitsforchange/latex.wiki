@@ -206,6 +206,35 @@ A numeração das notas explicativas é feita em algarismos arábicos, devendo t
 ### Lombada
 ![abnt](https://img.shields.io/badge/NBR-12225:2004-yellow.svg)
 
+Estabelece os requisitos para a apresentação de lombadas e aplica-se exclusivamente a
+documentos em caracteres latinos, gregos ou cirílicos.
+Ademais, tem por finalidade oferecer regras para a apresentação de lombadas para editores,
+encadernadores, livreiros, bibliotecas e seus clientes.
+No entanto, esta Norma também pode ser aplicada a lombadas de outros suportes, como os de gravação de vídeo e de gravação de som.
+
+#### Estrutura
+
+A lombada deve conter os seguintes elementos:
+
+- nome(s) do(s) autor(es), quando houver;
+- título;
+- elementos alfanuméricos de identificação de volume, fascículo e data, se houver;
+- logomarca da editora.
+
+> Recomenda-se a reserva de um espaço, se possível de 30 mm, na borda inferior da lombada, sem comprometer as informações ali contidas, para a colocação de elementos de identificação que possibilitem a localização do documento.
+
+#### Regras gerais de apresentação
+
+- O nome do autor deve ser impresso no mesmo sentido da lombada.
+Se houver mais de um autor, os nomes devem ser impressos um abaixo do outro nas lombadas horizontais e
+separados por sinais de pontuação, espaços ou sinais gráficos nas lombadas descendentes, abreviando-se
+ou omitindo-se o(s) prenome(s), quando necessário, no caso de autores pessoais.
+- O título deve ser impresso no mesmo sentido do(s) nome(s) do(s) autor(es), abreviado, quando necessário. Podendo estar impresso tanto horizontalmente, quanto longitudinalmente. Quando este for o caso, deve ser legível do alto para o pé da lombada de forma a possibilitar sua leitura quando o documento está com a face dianteira voltada para cima.
+- Os elementos alfanuméricos de identificação devem corresponder ao conteúdo abrangido pelo documento, abreviados, quando necessário, de acordo com sua natureza, separados por sinais de pontuação, espaços ou sinais gráficos, e impressos no mesmo sentido da lombada.
+- A logomarca da editora deve ser impressa no mesmo sentido da lombada.
+- Para os casos em que as lombadas não comportam inscrições, deve-se utilizar *título de margem de capa*.
+Este é impresso longitudinalmente e legível do alto para o pé, ao lado da lombada.
+
 ### Folha de rosto
 ![abnt](https://img.shields.io/badge/CCAA-2.ed.:1978-yellow.svg)
 
