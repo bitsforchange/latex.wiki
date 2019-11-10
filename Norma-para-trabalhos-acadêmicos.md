@@ -241,6 +241,44 @@ Este é impresso longitudinalmente e legível do alto para o pé, ao lado da lom
 ### Resumo na língua vernácula
 ![abnt](https://img.shields.io/badge/NBR-6028:2003-yellow.svg)
 
+Estabelece os requisitos para apresentação de sumário de documentos que exijam visão de conjunto e facilidade de localização das seções e outras partes.
+Aplica-se também, no que couber, a documentos eletrônicos.
+Faz uso complementar da norma [NBR 6024](#numeração-progressiva).
+
+#### Definições
+
+- **índice:** Lista de palavras ou frases, ordenadas segundo determinado critério, que localiza e remete para as informações contidas no texto.
+- **lista:** Enumeração de elementos selecionados do texto, tais como datas, ilustrações, exemplos etc., na ordem de sua ocorrência.
+- **sumário:** Enumeração das divisões, seções e outras partes de uma publicação, na mesma ordem e grafia em que a matéria nele se sucede.
+
+#### Localização
+
+O sumário deve ser localizado:
+- como último elemento pré-textual;
+- quando houver mais de um volume, deve ser incluído o sumário de toda a obra em todos os volumes, de forma que se tenha conhecimento do conteúdo, independente do volume consultado.
+
+Em publicações periódicas, o sumário:
+- deve ser colocado na mesma posição em todos os fascículos, em todos os volumes;
+- pode estar no anverso da folha de rosto, concluído no verso, se necessário;
+- pode estar na primeira capa, concluído, se necessário, na quarta capa;
+- pode estar na quarta capa, concluído, se necessário, na terceira capa ou no miolo.
+
+#### Regras gerais de apresentação
+
+- A palavra sumário deve ser centralizada e com a mesma tipologia da fonte utilizada para as seções primárias.
+- A subordinação dos itens do sumário deve ser destacada pela apresentação tipográfica utilizada no texto.
+- Os elementos pré-textuais não devem constar no sumário.
+- Os indicativos das seções que compõem o sumário, se houver, devem ser alinhados à esquerda, conforme a
+[NBR 6024](#numeração-progressiva).
+- Os títulos, e os subtítulos, se houver, sucedem os indicativos das seções. Recomenda-se que sejam alinhados pela margem do título do indicativo mais extenso.
+- O(s) nome(s) do(s) autor(es), se houver, sucede(m) os títulos e os subtítulos.
+- A paginação deve ser apresentada sob uma das seguintes formas:
+(a) número da primeira página (exemplo: 27);
+(b) números das páginas inicial e final, separadas por hífen (exemplo: 91-143);
+(c) números das páginas em que se distribui o texto (exemplo: 27, 35, 64 ou 27-30, 35-38, 64-70).
+- Se houver um único sumário, podem ser colocadas traduções dos títulos após os títulos originais, separados por barra oblíqua ("/") ou travessão ("&mdash;").
+- Se o documento for apresentado em mais de um idioma, para o mesmo texto, recomenda-se um sumário separado para cada idioma, inclusive a palavra sumário, em páginas distintas.
+
 ### Sumário
 ![abnt](https://img.shields.io/badge/NBR-6027:2003-yellow.svg)
 
