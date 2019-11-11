@@ -118,7 +118,7 @@ sistematização (obras literárias em geral).
 ![abnt](https://img.shields.io/badge/NBR-10520:2002-yellow.svg)
 
 Especifica as características exigíveis para apresentação de citações em documentos.
-Faz uso complementar das normas [NBR 6023](#referências) e [NBR 10522](#abreviação).
+Faz uso complementar das normas [NBR 6023](#referências) e [NBR 10522](#abreviação-bibliográfica).
 
 #### Regras gerais de apresentação
 
@@ -310,10 +310,168 @@ Em publicações periódicas, o sumário:
 ### Referências
 ![abnt](https://img.shields.io/badge/NBR-6023:2002-yellow.svg)
 
+Estabelece os elementos a serem incluídos em referências, determinando a ordem dos elementos e as convenções para transcrição e apresentação da informação originada do documento e/ou outras fontes de informação.
+Esta Norma destina-se a orientar a preparação e compilação de referências de material utilizado para a produção de documentos e para inclusão em bibliografias, resumos, resenhas, recensões e outros.
+No entanto, esta Norma não se aplica às descrições usadas em bibliotecas, nem as substitui.
+Faz uso complementar das normas [NBR 6032](#abreviação-de-títulos), [NBR 10520](#citações), [NBR 10522](#abreviação-bibliográfica) e [CCAA2](#folha-de-rosto).
+
+#### Elementos da referência
+
+- **Essenciais:** são as informações indispensáveis à identificação do documento, estão estritamente vinculados ao suporte documental e variam, portanto, conforme o tipo.
+- **Complementares:** são as informações que, acrescentadas após os elementos essenciais, permitem melhor caracterizar os documentos.
+
+> Os elementos essenciais e complementares são retirados do próprio documento. Quando isso não for possível, utilizam-se outras fontes de informação, indicando-se os dados assim obtidos entre colchetes.
+
+#### Localização
+
+Pode aparecer no rodapé, no fim de texto ou de capítulo, em lista de referências e tecedendo resumos, resenhas e recensões.
+
+#### Regras gerais de apresentação
+
+- Os elementos essenciais e complementares da referência devem ser apresentados em sequência padronizada.
+- Para compor cada referência, deve-se obedecer à sequência dos elementos, conforme apresentados em [Modelos de referências](#modelos-de-referências) e [Transcrição dos elementos](#transcrição-dos-elementos).
+- As referências são alinhadas somente à margem esquerda do texto e de forma a se identificar individualmente cada documento, em espaço simples e separadas entre si por espaço duplo. Quando aparecerem em notas de rodapé, serão alinhadas, a partir da segunda linha da mesma referência, abaixo da primeira letra da primeira palavra, de forma a destacar o expoente e sem espaço entre elas.
+- A pontuação segue padrões internacionais e deve ser uniforme para todas as referências. As abreviaturas devem ser conforme a [NBR 10522](#abreviação-bibliográfica).
+- O recurso tipográfico (negrito, grifo ou itálico) utilizado para destacar o elemento título deve ser uniforme em todas as referências de um mesmo documento. Isto não se aplica às obras sem indicação de autoria, ou de responsabilidade, cujo elemento de entrada é o próprio título, já destacado pelo uso de letras maiúsculas na primeira palavra, com exclusão de artigos (definidos e indefinidos) e palavras monossilábicas.
+- As referências constantes em uma lista padronizada devem obedecer aos mesmos princípios. Ao optar pela utilização de elementos complementares, estes devem ser incluídos em todas as referências daquela lista.
+- Os casos omissos devem ser resolvidos utilizando-se o [CCAA2](#folha-de-rosto).
+
+#### Modelos de referências
+
+##### Para monografias como um todo
+
+Inclui livro e/ou folheto (manual, guia, catálogo, enciclopédia, dicionário etc.) e trabalhos acadêmicos (teses, dissertações, entre outros).
+
+- Os elementos essenciais são: autor(es), título, edição, local, editora e data de publicação.
+- Quando necessário, acrescentam-se elementos complementares à referência para melhor identificar o documento.
+
+##### Para monografias em meio eletrônico
+
+Inclui os mesmos tipos indicados anteriormente, porém em meio eletrônico (disquetes, CD-ROM, online etc.)
+
+- As referências devem obedecer aos padrões indicados para os documentos monográficos no todo, acrescidas das
+informações relativas à descrição física do meio eletrônico.
+- Quando se tratar de obras consultadas online, também são essenciais as informações sobre o endereço eletrônico, apresentado entre os sinais `< >`, precedido da expressão `Disponível em:` e a data de acesso ao documento, precedida da expressão `Acesso em:`, opcionalmente acrescida dos dados referentes a hora, minutos e segundos.
+
+> Não se recomenda referenciar material eletrônico de curta duração nas redes.
+
+##### Para parte de monografia
+
+Inclui capítulo, volume, fragmento e outras partes de uma obra, com autor(es) e/ou título próprios.
+
+- Os elementos essenciais são: autor(es), título da parte, seguidos da expressão "In:", e da referência completa da monografia no todo. No final da referência, deve-se informar a paginação ou outra forma de individualizar a parte referenciada.
+- Quando necessário, acrescentam-se elementos complementares à referência para melhor identificar o documento.
+
+##### Para parte de monografia em meio eletrônico
+
+Deve-se seguir as mesmas recomendações acima mencionadas.
+
+##### Publicação periódica
+
+Inclui a coleção como um todo, fascículo ou número de revista, número de jornal, caderno etc. na íntegra, e a matéria existente em um número, volume ou fascículo de periódico (artigos científicos de revistas, editoriais, matérias jornalísticas, seções, reportagens etc.).
+
+A referência de toda a coleção de um título de periódico é utilizada em listas de referências e catálogos de obras preparados por livreiros, bibliotecas ou editoras.
+
+**Publicação periódica como um todo**
+
+- Os elementos essenciais são: título, local de publicação, editora , datas de início e de encerramento da publicação, se houver.
+- Quando necessário, acrescentam-se elementos complementares à referência para melhor identificar o documento.
+
+**Partes de revista, boletim etc.**
+
+- Inclui volume, fascículo, números especiais e suplementos, entre outros, sem título próprio.
+- Os elementos essenciais são: título da publicação, local de publicação, editora, numeração do ano e/ou volume, numeração do fascículo, informações de períodos e datas de sua publicação.
+- Quando necessário, acrescentam-se elementos complementares à referência para melhor identificar o documento.
+
+**Artigo e/ou matéria de revista, boletim etc.**
+
+- Inclui partes de publicações periódicas (volumes, fascículos, números especiais e suplementos, com título próprio), comunicações, editorial, entrevistas, recensões, reportagens, resenhas e outros.
+- Os elementos essenciais são: autor(es), título da parte, artigo ou matéria, título da publicação, local de publicação, numeração correspondente ao volume e/ou ano, fascículo ou número, paginação inicial e final, quando se tratar de artigo ou matéria, data ou intervalo de publicação e particularidades que identificam a parte (se houver).
+- Quando necessário, acrescentam-se elementos complementares à referência para melhor identificar o documento.
+
+**Artigo e/ou matéria de revista, boletim etc. em meio eletrônico**
+
+Devem obedecer aos padrões indicados no item anterior acrescidas das informações relativas à descrição física do meio eletrônico (disquetes, CD-ROM, online etc.).
+
+**Artigo e/ou matéria de jornal**
+
+- Inclui comunicações, editorial, entrevistas, recensões, reportagens, resenhas e outros.
+- Os elementos essenciais são: autor(es) (se houver), título, título do jornal, local de publicação, data de publicação, seção, caderno ou parte do jornal e a paginação correspondente. Quando não houver seção, caderno ou parte, a paginação do artigo ou matéria precede a data.
+- Quando necessário, acrescentam-se elementos complementares à referência para melhor identificar o documento.
+
+**Artigo e/ou matéria de jornal em meio eletrônico**
+
+Devem obedecer aos padrões indicados no item anterior acrescidas das informações relativas à descrição física do meio eletrônico (disquetes, CD-ROM, online etc.).
+
+##### Evento como um todo
+
+Inclui o conjunto dos documentos reunidos num produto final do próprio evento (atas, anais, resultados, *proceedings*, entre outras denominações).
+
+- Os elementos essenciais são: nome do evento, numeração (se houver), ano e local (cidade) de realização. Em seguida, deve-se mencionar o título do documento (anais, atas, tópico temático etc.), seguido dos dados de local de publicação, editora e data da publicação.
+- Quando necessário, acrescentam-se elementos complementares à referência para melhor identificar o documento.
+- **Evento como um todo em meio eletrônico:** devem obedecer aos padrões indicados anteriormente nesta seção acrescidas das informações relativas à descrição física do meio eletrônico (disquetes, CD-ROM, online etc.).
+
+##### Trabalho apresentado em evento
+
+Inclui trabalhos apresentados em evento (parte do evento).
+
+- Os elementos essenciais são: autor(es), título do trabalho apresentado, seguido da expressão In:, nome do evento, numeração do evento (se houver), ano e local (cidade) de realização, título do documento (anais, atas, tópico temático etc.), local, editora, data de publicação e página inicial e final da parte referenciada.
+- Quando necessário, acrescentam-se elementos complementares à referência para melhor identificar o documento.
+- **Trabalho apresentado em evento em meio eletrônico:** devem obedecer aos padrões indicados anteriormente nesta seção acrescidas das informações relativas à descrição física do meio eletrônico (disquetes, CD-ROM, online etc.).
+
+##### Patente
+
+Os elementos essenciais são: entidade responsável e/ou autor, título, número da patente e datas (do período de registro).
+
+##### Documento jurídico
+
+Inclui legislação, jurisprudência (decisões judiciais) e doutrina (interpretação dos textos legais).
+
+**Legislação**
+
+- Compreende a Constituição, as emendas constitucionais e os textos legais infraconstitucionais (lei complementar e ordinária, medida provisória, decreto em todas as suas formas, resolução do Senado Federal) e normas emanadas das entidades públicas e privadas (ato normativo, portaria, resolução, ordem de serviço, instrução normativa, comunicado, aviso, circular, decisão administrativa, entre outros).
+- Os elementos essenciais são: jurisdição (ou cabeçalho da entidade, no caso de se tratar de normas), título, numeração, data e dados da publicação. No caso de Constituições e suas emendas, entre o nome da jurisdição e o título, acrescenta-se a palavra Constituição, seguida do ano de promulgação, entre parênteses.
+- Quando necessário, acrescentam-se elementos complementares à referência para melhor identificar o
+documento.
+
+**Jurisprudência (decisões judiciais)**
+
+- Compreende súmulas, enunciados, acórdãos, sentenças e demais decisões judiciais.
+- Os elementos essenciais são: jurisdição e órgão judiciário competente, título (natureza da decisão ou ementa) e número, partes envolvidas (se houver), relator, local, data e dados da publicação.
+- Quando necessário, acrescentam-se elementos complementares à referência para melhor identificar o documento.
+
+**Doutrina**
+
+Inclui toda e qualquer discussão técnica sobre questões legais (monografias, artigos de periódicos, _papers_ etc.), referenciada conforme o tipo de publicação.
+
+**Documento jurídico em meio eletrônico**
+
+Devem obedecer aos padrões indicados para documento jurídico acrescidas das informações relativas à descrição física do meio eletrônico (disquetes, CD-ROM, online etc.).
+
+##### Imagem em movimento
+
+- Inclui filmes, videocassetes, DVD, entre outros.
+- Os elementos essenciais são: título, diretor, produtor, local, produtora, data e especificação do suporte em unidades físicas.
+- Quando necessário, acrescentam-se elementos complementares à referência para melhor identificar o documento.
+
+##### Documento iconográfico
+
+- Inclui pintura, gravura, ilustração, fotografia, desenho técnico, diapositivo, diafilme, material estereográfico, transparência, cartaz entre outros.
+- ... p.10
+
+#### Transcrição dos elementos
+
+
+
 ### Índice(s)
 ![abnt](https://img.shields.io/badge/NBR-6034:2004-yellow.svg)
 
-### Abreviação
+### Abreviação bibliográfica
 ![abnt](https://img.shields.io/badge/NBR-10522:1988-yellow.svg)
 
 https://www.abntcatalogo.com.br/norma.aspx?ID=55120
+
+### Abreviação de títulos
+![abnt](https://img.shields.io/badge/NBR-6032:1989-yellow.svg)
+
+https://www.abntcatalogo.com.br/norma.aspx?ID=4243
