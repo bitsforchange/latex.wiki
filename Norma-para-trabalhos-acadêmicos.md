@@ -567,11 +567,11 @@ indicada.
 - A data de publicação deve ser indicada em algarismos arábicos.
 - Por se tratar de elemento essencial para a referência, sempre deve ser indicada uma data, seja da publicação,
 distribuição, do *copyright*, da impressão, da apresentação (depósito) de um trabalho acadêmico, ou outra.
-- Se nenhuma data de publicação puder ser determinada, registra-se uma data aproximada entre colchetes, conforme indicado em [MUDAR AQUI PARA UMA PÁGINA ESPECÍFICA](#). p.17
+- Se nenhuma data de publicação puder ser determinada, registra-se uma data aproximada entre colchetes, conforme indicado em [Referências de tempo](https://github.com/bitsforchange/latex-feelings/wiki/Refer%C3%AAncias-de-tempo).
 - Nas referências de vários volumes de um documento, produzidos em um período, indicam-se as datas mais antiga e mais recente da publicação, separadas por hífen.
 - Em listas e catálogos, para as coleções de periódicos em curso de publicação, indica-se apenas a data inicial seguida de hífen e um espaço.
 - Em caso de publicação periódica, indicam-se as datas inicial e final do período de edição, quando se tratar de publicação encerrada.
-- Os meses devem ser indicados de forma abreviada, no idioma original da publicação, conforme [MUDAR AQUI PARA UMA PÁGINA ESPECÍFICA](#). p.22
+- Os meses devem ser indicados de forma abreviada, no idioma original da publicação, conforme [Referências de tempo](https://github.com/bitsforchange/latex-feelings/wiki/Refer%C3%AAncias-de-tempo).
 - Se a publicação indicar, em lugar dos meses, as estações do ano ou as divisões do ano em trimestres, semestres
 etc., transcrevem-se os primeiros tais como figuram no documento e abreviam-se os últimos.
 
