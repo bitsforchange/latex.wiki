@@ -457,11 +457,174 @@ Devem obedecer aos padrões indicados para documento jurídico acrescidas das in
 ##### Documento iconográfico
 
 - Inclui pintura, gravura, ilustração, fotografia, desenho técnico, diapositivo, diafilme, material estereográfico, transparência, cartaz entre outros.
-- ... p.10
+- Os elementos essenciais são: autor, título (quando não existir, deve-se atribuir uma denominação ou a indicação Sem título, entre colchetes), data e especificação do suporte. Exemplo: KOBAYASHI, K. **Doença dos xavantes.** 1980. 1 fotografia.
+- Quando necessário, acrescentam-se elementos complementares à referência para melhor identificar o documento. Exemplo: KOBAYASHI, K. **Doença dos xavantes.** 1980. 1 fotografia, color., 16 cm x 56 cm.
+- Para os documentos iconográficos em meio eletrônico, as referências devem obedecer aos padrões indicados nos itens anteriores acrescidas das informações relativas à descrição física do meio eletrônico (disquetes, CD-ROM, online etc.).
+
+##### Documento cartográfico
+
+- Inclui atlas, mapa, globo, fotografia aérea entre outros. As referências devem obedecer aos padrões indicados para outros tipos de documentos, quando necessário.
+- Os elementos essenciais são: autor(es), título, local, editora, data de publicação, designação específica e escala.
+- Quando necessário, acrescentam-se elementos complementares à referência para melhor identificar o documento.
+- Para os documentos cartográficos em meio eletrônico, as referências devem obedecer aos padrões indicados nos itens anteriores acrescidas das informações relativas à descrição física do meio eletrônico (disquetes, CD-ROM, online etc.).
+
+##### Documento sonoro no todo
+
+- Inclui disco, CD (compact disc), cassete, rolo, entre outros.
+- Os elementos essenciais são: compositor(es) ou intérprete(s), título, local, gravadora (ou equivalente), data e especificação do suporte.
+- Quando necessário, acrescentam-se elementos complementares à referência para melhor identificar o documento.
+
+##### Documento sonoro em parte
+
+- Inclui partes e faixas de documentos sonoros.
+- Os elementos essenciais são: compositor(es), intérprete(s) da parte (ou faixa de gravação), título, seguidos da expressão In:, e da referência do documento sonoro no todo. No final da referência, deve-se informar a faixa ou outra forma de individualizar a parte referenciada.
+- Quando necessário, acrescentam-se elementos complementares à referência para melhor identificar o documento.
+
+##### Partitura
+
+- Inclui partituras impressas e em suporte ou meio eletrônico.
+- Os elementos essenciais são: autor(es), título, local, editora, data, designação específica e instrumento a que se destina.
+- Quando necessário, acrescentam-se elementos complementares à referência para melhor identificar o documento.
+- Para as partituras em meio eletrônico, as referências devem obedecer aos padrões indicados nos itens anteriores acrescidas das informações relativas à descrição física do meio eletrônico (disquetes, CD-ROM, online etc.).
+
+##### Documento tridimensional
+
+- Inclui esculturas, maquetes, objetos e suas representações (fósseis, esqueletos, objetos de museu, animais empalhados, monumentos entre outros).
+- Os elementos essenciais são: autor(es), quando for possível identificar o criador artístico do objeto, título (quando não existir, deve-se atribuir uma denominação ou a indicação Sem título, entre colchetes), data e especificação do objeto.
+- Quando necessário, acrescentam-se elementos complementares à referência para melhor identificar o documento.
+
+##### Documento de acesso exclusivo em meio eletrônico
+
+- Inclui bases de dados, listas de discussão, BBS (site), arquivos em disco rígido, programas, conjuntos de programas e mensagens eletrônicas entre outros.
+- Os elementos essenciais são: autor(es), título do serviço ou produto, versão (se houver) e descrição física do meio eletrônico.
+> NOTA – No caso de arquivos eletrônicos, acrescentar a respectiva extensão à denominação atribuída ao arquivo.
+- Quando necessário, acrescentam-se elementos complementares à referência para melhor identificar o documento.
+> NOTA - As mensagens que circulam por intermédio do correio eletrônico devem ser referenciadas somente quando não se dispuser de nenhuma outra fonte para abordar o assunto em discussão. Mensagens trocadas por e-mail têm caráter informal, interpessoal e efêmero, e desaparecem rapidamente, não sendo recomendável seu uso como fonte científica ou técnica de pesquisa.
 
 #### Transcrição dos elementos
 
+Os padrões indicados nesta seção aplicam-se a todos os tipos de documentos descritos na seção anterior.
 
+##### Autoria
+
+Para indicação da forma correta de entrada de nomes, pessoais e/ou de entidades, deve ser utilizado o Código de Catalogação Anglo-Americano vigente [(CCAA2)](#folha-de-rosto).
+
+**Autor pessoal**
+
+- Indica(m)-se o(s) autor(es), de modo geral, pelo último sobrenome, em maiúsculas, seguido do(s) prenome(s) e outros sobrenomes, abreviado(s) ou não. Recomenda-se, tanto quanto possível, o mesmo padrão para abreviação de nomes e sobrenomes, usados na mesma lista de referências. Os nomes devem ser separados por ponto-e-vírgula, seguido de espaço.
+- Quando existirem mais de três autores, indica-se apenas o primeiro, acrescentando-se a expressão `et al`.
+> NOTA – Em casos específicos (projetos de pesquisa científica, indicação de produção científica em relatórios para órgãos de financiamento etc.), nos quais a menção dos nomes for indispensável para certificar a autoria, é facultado indicar todos os nomes.
+- Quando houver indicação explícita de responsabilidade pelo conjunto da obra, em coletâneas de vários autores, a entrada deve ser feita pelo nome do responsável, seguida da abreviação, no singular, do tipo de participação (organizador, compilador, editor, coordenador etc.), entre parênteses.
+- No caso da obra publicada sob pseudônimo, este deve ser adotado na referência, desde que seja a forma adotada
+pelo autor.
+- Outros tipos de responsabilidade (tradutor, revisor, ilustrador entre outros) podem ser acrescentados após o título, conforme aparecem no documento. Quando existirem mais de três nomes exercendo o mesmo tipo de responsabilidade, aplica-se o recomendado para quando existirem mais de três autores.
+
+**Autor entidade**
+
+- As obras de responsabilidade de entidade (órgãos governamentais, empresas, associações, congressos, seminários etc.) têm entrada, de modo geral, pelo seu próprio nome, por extenso.
+- Quando a entidade tem uma denominação genérica, seu nome é precedido pelo nome do órgão superior, ou pelo
+nome da jurisdição geográfica à qual pertence.
+- Quando a entidade, vinculada a um órgão maior, tem uma denominação específica que a identifica, a entrada é feita diretamente pelo seu nome. Em caso de duplicidade de nomes, deve-se acrescentar no final a unidade geográfica que identifica a jurisdição, entre parênteses.
+
+**Autoria desconhecida**
+
+Em caso de autoria desconhecida, a entrada é feita pelo título. O termo anônimo não deve ser usado em substituição ao nome do autor desconhecido.
+
+##### Título e subtítulo
+
+- O título e o subtítulo (se for usado) devem ser reproduzidos tal como figuram no documento, separados por dois-pontos.
+- Em títulos e subtítulos demasiadamente longos, podem-se suprimir as últimas palavras, desde que não seja alterado o sentido. A supressão deve ser indicada por reticências.
+- Quando o título aparecer em mais de uma língua, registra-se o primeiro. Opcionalmente, registra-se o segundo ou o que estiver em destaque, separando-o do primeiro pelo sinal de igualdade.
+- Quando se referenciam periódicos no todo (toda a coleção), ou quando se referencia integralmente um número ou fascículo, o título deve ser sempre o primeiro elemento da referência, devendo figurar em letras maiúsculas.
+- No caso de periódico com título genérico, incorpora-se o nome da entidade autora ou editora, que se vincula ao título por uma preposição entre colchetes.
+- Os títulos dos periódicos podem ser abreviados, conforme a [NBR 6032](#abreviação-de-títulos).
+- Quando não existir título, deve-se atribuir uma palavra ou frase que identifique o conteúdo do documento, entre colchetes.
+
+##### Edição
+
+- Quando houver uma indicação de edição, esta deve ser transcrita, utilizando-se abreviaturas dos numerais ordinais e da palavra edição, ambas na forma adotada na língua do documento.
+- Indicam-se emendas e acréscimos à edição, de forma abreviada.
+- Considerar a versão de documentos eletrônicos como equivalente à edição e transcrevê-la como tal.
+
+##### Local
+
+- O nome do local (cidade) de publicação deve ser indicado tal como figura no documento.
+- No caso de homônimos de cidades, acrescenta-se o nome do estado, do país etc.
+- Quando houver mais de um local para uma só editora, indica-se o primeiro ou o mais destacado.
+- Quando a cidade não aparece no documento, mas pode ser identificada, indica-se entre colchetes.
+- Não sendo possível determinar o local, utiliza-se a expressão *sine loco*, abreviada, entre colchetes [S.l.].
+
+##### Editora
+
+- O nome da editora deve ser indicado tal como figura no documento, abreviando-se os prenomes e suprimindo-se palavras que designam a natureza jurídica ou comercial, desde que sejam dispensáveis para identificação.
+- Quando houver duas editoras, indicam-se ambas, com seus respectivos locais (cidades). Se as editoras forem três ou mais, indica-se a primeira ou a que estiver em destaque.
+- Quando a editora não puder ser identificada, deve-se indicar a expressão *sine nomine*, abreviada, entre colchetes [s.n.].
+- Quando o local e o editor não puderem ser identificados na publicação, utilizam-se ambas as expressões, abreviadas e entre colchetes [S.l.: s.n.].
+- Quando a editora é a mesma instituição ou pessoa responsável pela autoria e já tiver sido mencionada, não é
+indicada.
+
+##### Data
+- A data de publicação deve ser indicada em algarismos arábicos.
+- Por se tratar de elemento essencial para a referência, sempre deve ser indicada uma data, seja da publicação,
+distribuição, do *copyright*, da impressão, da apresentação (depósito) de um trabalho acadêmico, ou outra.
+- Se nenhuma data de publicação puder ser determinada, registra-se uma data aproximada entre colchetes, conforme indicado em [MUDAR AQUI PARA UMA PÁGINA ESPECÍFICA](#). p.17
+- Nas referências de vários volumes de um documento, produzidos em um período, indicam-se as datas mais antiga e mais recente da publicação, separadas por hífen.
+- Em listas e catálogos, para as coleções de periódicos em curso de publicação, indica-se apenas a data inicial seguida de hífen e um espaço.
+- Em caso de publicação periódica, indicam-se as datas inicial e final do período de edição, quando se tratar de publicação encerrada.
+- Os meses devem ser indicados de forma abreviada, no idioma original da publicação, conforme [MUDAR AQUI PARA UMA PÁGINA ESPECÍFICA](#). p.22
+- Se a publicação indicar, em lugar dos meses, as estações do ano ou as divisões do ano em trimestres, semestres
+etc., transcrevem-se os primeiros tais como figuram no documento e abreviam-se os últimos.
+
+##### Descrição física
+
+- Pode-se registrar o número da última página, folha ou coluna de cada sequência, respeitando-se a forma encontrada (letras, algarismos romanos e arábicos).
+- Quando o documento for constituído de apenas uma unidade física, ou seja, um volume, indica-se o número total de páginas ou folhas, seguido da abreviatura p. ou f.
+> NOTA – A folha é composta de duas páginas: anverso e verso. Alguns trabalhos, como teses e dissertações, são impressos apenas no anverso e, neste caso, indica-se f.
+- Quando o documento for publicado em mais de uma unidade física, ou seja, mais de um volume, indica-se a
+quantidade de volumes, seguida da abreviatura v.
+- Se o número de volumes bibliográficos diferir do número de volumes físicos, indica-se primeiro o número de volumes bibliográficos, seguido do número de volumes físicos.
+- Quando se referenciarem partes de publicações, mencionam-se os números das folhas ou páginas inicial e final,
+precedidos da abreviatura f. ou p., ou indica-se o número do volume, precedido da abreviatura v., ou outra forma de individualizar a parte referenciada.
+- Quando a publicação não for paginada ou a numeração de páginas for irregular, indica-se esta característica.
+
+##### Ilustrações
+
+Podem-se indicar as ilustrações de qualquer natureza pela abreviatura `il.`; para ilustrações coloridas, usar `il. color.`
+
+##### Dimensões
+
+Em listas de referências, pode-se indicar a altura do documento em centímetros e, em caso de formatos excepcionais, também a largura. Em ambos os casos, aproximam-se as frações ao centímetro seguinte, com exceção de documentos tridimensionais, cujas medidas são dadas com exatidão.
+
+##### Séries e coleções
+
+Após todas as indicações sobre os aspectos físicos, podem ser incluídas as notas relativas a séries e/ou coleções. Indicam-se, entre parênteses, os títulos das séries e coleções, separados, por vírgula, da numeração, em algarismos arábicos, se houver.
+
+##### Notas
+
+- Sempre que necessário à identificação da obra, devem ser incluídas notas com informações complementares, ao final da referência, sem destaque tipográfico.
+- Em documentos traduzidos, pode-se indicar a fonte da tradução, quando mencionada.
+- No caso de tradução feita com base em outra tradução, indica-se, além da língua do texto traduzido, a do texto
+original.
+- As separatas devem ser transcritas como figuram na publicação.
+- Nas teses, dissertações ou outros trabalhos acadêmicos devem ser indicados em nota o tipo de documento (tese, dissertação, trabalho de conclusão de curso etc.), o grau, a vinculação acadêmica, o local e a data da defesa, mencionada na folha de aprovação (se houver).
+- Outras notas podem ser incluídas, desde que sejam consideradas importantes para a identificação e localização de fontes de pesquisa.
+
+#### Ordenação das referências
+
+As referências dos documentos citados em um trabalho devem ser ordenadas de acordo com o sistema utilizado para
+citação no texto, conforme [NBR 10520](#citações).
+Os sistemas mais utilizados são: alfabético (ordem alfabética de entrada) e numérico (ordem de citação no texto).
+
+##### Sistema alfabético
+
+- As referências devem ser reunidas no final do trabalho, do artigo ou do capítulo, em uma única ordem alfabética. As chamadas no texto devem obedecer à forma adotada na referência, com relação à escolha da entrada, mas não necessariamente quanto à grafia, conforme a [NBR 10520](#citações).
+- Eventualmente, o(s) nome(s) do(s) autor(es) de várias obras referenciadas sucessivamente, na mesma página, pode(m) ser substituído(s), nas referências seguintes à primeira, por um traço sublinear (equivalente a seis espaços) e ponto.
+- Além do nome do autor, o título de várias edições de um documento referenciado sucessivamente, na mesma página, também pode ser substituído por um traço sublinear nas referências seguintes à primeira (conforme 9.1.1).
+
+##### Sistema numérico
+
+A lista de referências deve seguir a mesma ordem numérica crescente.
+O sistema numérico não pode ser usado concomitantemente para notas de referência e notas explicativas.
 
 ### Índice(s)
 ![abnt](https://img.shields.io/badge/NBR-6034:2004-yellow.svg)
