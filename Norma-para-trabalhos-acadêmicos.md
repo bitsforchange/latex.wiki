@@ -629,6 +629,68 @@ O sistema numérico não pode ser usado concomitantemente para notas de referên
 ### Índice(s)
 ![abnt](https://img.shields.io/badge/NBR-6034:2004-yellow.svg)
 
+Estabelece os requisitos de apresentação e os critérios básicos para a elaboração de índices, e aplica-se, no que couber, aos índices automatizados.
+Faz uso complementar das normas [NBR 6033](#procedimento-para-ordem-alfabética) e [CCAA2](#folha-de-rosto).
+
+#### Classificação
+
+Quanto à ordenação, o índice pode ser em:
+- ordem alfabética;
+- ordem sistemática;
+- ordem cronológica;
+- ordem numérica;
+- ordem alfanumérica.
+
+Quanto ao enfoque, o índice pode ser:
+- especial, quando organizado por:
+> - autores;
+> - assuntos;
+> - títulos;
+> - pessoas e/ou entidades;
+> - nomes geográficos;
+> - citações;
+> - anunciantes e matérias publicitárias;
+- geral, quando combinadas duas ou mais das categorias indicadas na alínea no item anterior. Exemplo: Índice de autores e assuntos.
+
+#### Localização
+
+O índice deve ser impresso no final do documento, com paginação consecutiva ou em volume separado.
+
+#### Regras gerais de apresentação
+
+- O índice deve abranger as informações extraídas do documento, inclusive material expressivo contido nas notas explicativas, apêndice(s) e anexo(s), entre outros.
+- O índice pode complementar informações não expressas no documento, tais como nomes completos,
+datas de identificação, nomes de compostos químicos etc., como sinalizado abaixo por (*).
+- O índice deve ser organizado de acordo com um padrão lógico e facilmente identificável pelos usuários. Quando a forma adotada na elaboração do índice ocasionar duplicidade de interpretações, deve-se acrescentar, no início do índice, uma nota explicativa do padrão adotado e das exceções eventuais.
+- O título do índice deve definir sua função e/ou conteúdo. Exemplos: índice de assunto, índice cronológico, índice onomástico etc.
+- Em índice alfabético, recomenda-se imprimir, no canto superior externo de cada página, as letras
+iniciais ou a primeira e última entradas da página.
+- No índice geral, as entradas de cada categoria devem ser diferenciadas graficamente e ordenadas conforme a [NBR 6033](#procedimento-para-ordem-alfabética).
+- Recomenda-se a apresentação das entradas em linhas separadas, com recuo progressivo da esquerda para a direita para subcabeçalhos.
+- Quando as subdivisões de um cabeçalho se estendem de uma página (ou coluna) para a seguinte, o cabeçalho e, se necessário, um subcabeçalho deve(m) ser repetido(s) e acrescido(s) da palavra "continuação" entre parênteses ou em itálico, por extenso ou de forma abreviada.
+- Os termos adotados devem ser específicos, concisos e uniformes em todo o índice, baseando-se, sempre que possível, no próprio texto, normalizando-se, inclusive, as variações de singular e plural, nos termos utilizados em índices de assunto.
+> - Deve-se evitar o uso de artigos, adjetivos, conjunções etc. no início dos cabeçalhos.
+> - O cabeçalho pode ser, quando necessário, qualificado por uma expressão modificadora que lhe explicite o significado.
+- Quando as referências de um cabeçalho são muito numerosas, é conveniente especificá-lo por subcabeçalhos com seus indicativos próprios. O(s) subcabeçalho(s) deve(m) ser conciso(s), evitando repetir idéias ou termos do cabeçalho.
+- (*) A remissiva ver deve ser elaborada para:
+> a) termo sinônimo para termo escolhido. Exemplo: Aviação ver Aeronáutica
+>
+> b) termo popular para termo científico ou técnico. Exemplo: Sarna ver Escabiose
+>
+> c) termo antiquado para termo de uso atual. Exemplo: Disco voador ver Objeto Voador Não Identificado
+>
+> d) sigla para nome completo da entidade. Exemplo: ONU ver Organização das Nações Unidas
+>
+Em cabeçalhos compostos, as entradas devem ser elaboradas pelas palavras significativas, fazendo-se remissivas ou novas entradas para as palavras passíveis de serem procuradas.
+> NOTA: Recomenda-se que o cabeçalho para nome próprio seja elaborado conforme o [CCAA2](#folha-de-rosto) vigente, fazendo-se remissiva das formas alternativas (remissivas ver também) ou adotadas (remissivas ver).
+- A remissiva ver também deve ser elaborada para cabeçalhos que se relacionem com o cabeçalho
+proposto. Exemplo: Férias **ver também** Licença
+> NOTA: O recurso tipográfico (negrito, sublinhado, itálico ou outro) deve ser utilizado para destacar as expressões ver e ver também.
+- O indicativo dos itens do índice deve ser apresentado por:
+> - números extremos, ligados por hífen, quando o texto abranger páginas ou seções consecutivas. Exemplo: Aleitamento, 3-8
+> - números separados por vírgula, quando o texto abranger páginas ou seções não consecutivas. Exemplo: Aleitamento, 3, 8
+- número do volume ou parte correspondente, seguido de página(s) ou seção(ões) consecutivas ou não em documento composto de mais de um volume ou parte. Exemplos: Idade Média, v. 2, 36; v. 3, 81 ; Clorofila, pt. 1, 17 ; Encriptação, 3.1.3
+
 ### Abreviação bibliográfica
 ![abnt](https://img.shields.io/badge/NBR-10522:1988-yellow.svg)
 
@@ -638,3 +700,8 @@ https://www.abntcatalogo.com.br/norma.aspx?ID=55120
 ![abnt](https://img.shields.io/badge/NBR-6032:1989-yellow.svg)
 
 https://www.abntcatalogo.com.br/norma.aspx?ID=4243
+
+### Procedimento para ordem alfabética
+![abnt](https://img.shields.io/badge/NBR-6033:1989-yellow.svg)
+
+https://www.abntcatalogo.com.br/norma.aspx?ID=4075
