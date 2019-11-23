@@ -82,6 +82,33 @@ Diferente daqueles, estes estão em português (na maioria dos casos).
 | `\begin{resumo}...\end{resumo}` |  |  |  |
 | `\annex` |  |  |  |
 
+
+# Estrutura do código
+
+Segue a seguinte ordenação.
+
+## Identificação da classe
+
+Informações sobre licença, nome da classe, localização da classe no diretório e versão necessária do LaTeX.
+
+## Declarações preliminares
+
+Define-se:
+- as variáveis utilizadas pela classe,
+- as mensagens de erro e avisos,
+- a configuração da fonte do texto (caso não se utilize a determinada por outra classe),
+- a classe base do documento e suas configurações de papel e estrutura textual,
+- os pacotes necessários e suas respectivas configurações.
+
+## Opções
+
+Declara-se as opções disponíveis para a classe desenvolvida.
+
+## Mais declarações
+
+Define-se a configuração dos idiomas e as demais configurações de aparência do documento que necessitam dos pacotes definidos anteriormente.
+Assim como os comandos disponibilizados pela classe, tanto os novos, quanto os subscritos.
+
 # Referências
 
 - BRAAMS, J. **Standard Document Classes for LATEX version 2e**. Ago, 2019. The LaTeX Project: Core Documentation. Disponível em: <https://www.latex-project.org/help/documentation/>. Acesso em 20 de nov de 2019.
